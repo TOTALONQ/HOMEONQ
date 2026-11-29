@@ -42,6 +42,9 @@ header{position:fixed;z-index:50;inset:0 0 auto;height:var(--header);background:
 @media(max-width:650px){.header-inner{gap:8px}.lang-switch{padding:2px;margin-left:auto}.lang-switch a{min-width:30px;height:24px;padding:0 6px;font-size:.62rem}}
 /* Japanese headline: CJK glyphs are wide, keep the hero on two lines on phones */html[lang="ja"] .hero-copy h1{letter-spacing:-.045em}@media(max-width:650px){html[lang="ja"] .hero-copy h1{font-size:clamp(1.95rem,8.1vw,2.9rem);letter-spacing:-.055em}}
 @media(max-width:650px){html[lang="en"] .hero-copy h1{font-size:clamp(2.1rem,9.6vw,3.2rem);letter-spacing:-.06em}}
+/* Japanese line breaking: body keeps Korean words intact with word-break:keep-all, but Japanese has no spaces,
+   so one long phrase became an unbreakable min-content width and pushed the technology board past the phone screen. */
+html[lang="ja"] body{word-break:normal}
 /* ===== Hero video: placeholder state until the localized cut is added ===== */
 .video-poster{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(0deg,rgba(3,10,17,.52),rgba(3,10,17,.10) 70%);color:#eafcff;pointer-events:none}
 .video-frame.is-placeholder .video-poster{display:flex}
