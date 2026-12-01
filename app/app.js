@@ -824,7 +824,7 @@
 
   /* -------------------------------------------------- 시뮬레이션 */
   const STEP_LABELS = [
-    '샘플 관절좌표(33관절) 로드',
+    '샘플 관절좌표(시퀀스) 로드',
     '자세·동작 분석 (낙상/무활동/배회)',
     '텔레메트리 API 전송',
     '리포트·알림 화면 갱신',
@@ -1396,7 +1396,7 @@
           '<div class="detail-cell"><span>카메라</span><b>' + esc(dev.device_id) + '</b></div>' +
           '<div class="detail-cell"><span>상태</span><b>' + esc(dev.health_status || dev.status || 'active') + '</b></div>' +
           '<div class="detail-cell"><span>마지막 통신</span><b>' + esc(dev.last_seen_at ? relTime(dev.last_seen_at) : '-') + '</b></div>' +
-          '<div class="detail-cell"><span>분석</span><b>33관절 좌표</b></div>' +
+          '<div class="detail-cell"><span>분석</span><b>관절 좌표</b></div>' +
         '</div>' +
         '<div class="sim-note">실서비스에서는 <b>RTSP → MediaPipe → 텔레메트리</b> 파이프라인이 상시 동작하고, 앱에서는 WebRTC/RTSP 프록시로 영상을 봅니다. 지금은 카메라 없는 환경에서 분석·알림 흐름을 검증하는 단계입니다.</div>' +
         '<div class="sheet-actions"><button class="btn ghost block" data-close type="button">닫기</button></div></div>');
@@ -1420,7 +1420,7 @@
       note.innerHTML =
         '<strong>시연 흐름</strong>' +
         '<ol>' +
-          '<li>샘플 관절좌표(33관절 시퀀스) 로드</li>' +
+          '<li>샘플 관절좌표(시퀀스) 로드</li>' +
           '<li>규칙 기반 낙상·무활동·배회 감지</li>' +
           '<li>가상 기기 <code>POST /api/v1/device/*</code> 저장 (브라우저 localStorage)</li>' +
           '<li>보호자 리포트·낙상 알림 화면 갱신</li>' +
