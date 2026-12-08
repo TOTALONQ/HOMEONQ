@@ -204,6 +204,8 @@ nav a{font-size:.7rem;letter-spacing:.09em;white-space:nowrap}
 .cmp-media:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 3px);pointer-events:none}
 .cmp-rec{position:absolute;z-index:2;top:13px;left:14px;display:inline-flex;align-items:center;gap:7px;font-size:.56rem;letter-spacing:.2em;font-weight:700;color:#ffdede}
 .cmp-rec:before{content:"";width:7px;height:7px;border-radius:50%;background:#ef6b6b;box-shadow:0 0 8px #ef6b6b}
+.cmp-hud{position:absolute;inset:0;width:100%;height:100%;z-index:2}
+.cmp-time{position:absolute;z-index:2;right:15px;bottom:13px;font-size:.58rem;letter-spacing:.14em;color:#dff6f8;font-variant-numeric:tabular-nums;text-shadow:0 1px 4px rgba(0,0,0,.6)}
 .cmp--motion .cmp-media{background:radial-gradient(circle at 50% 42%,#144052,#061420 72%),#061420;display:flex;align-items:center;justify-content:center}
 .cmp--motion .cmp-media:after{background-image:linear-gradient(rgba(121,233,244,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(121,233,244,.09) 1px,transparent 1px);background-size:34px 34px;opacity:1}
 .cmp--motion .cmp-media svg{position:relative;z-index:1;width:100%;height:100%}
@@ -348,7 +350,7 @@ nav a{font-size:.7rem;letter-spacing:.09em;white-space:nowrap}
 @media(max-width:650px){nav a{font-size:.76rem;letter-spacing:.09em}.hero-bottom{display:none}.inq-panel{grid-template-columns:1fr}.ino-actions{width:100%}.ino-actions .btn{flex:1 1 auto}}
 </style></head><body><a class="skip" href="#main">本文へ移動</a><header><div class="wrap header-inner">
 <a class="logo" href="#home"><span class="logo-dot" aria-hidden="true"></span>HOMEONQ</a>
-<nav id="nav" aria-label="メインメニュー"><a href="#about">ABOUT</a><a href="#solutions">SOLUTIONS</a><a href="#use-case">USE CASE</a><a href="#technology">TECHNOLOGY</a><a href="#connected-care">CONNECTED CARE</a><a href="#roadmap">IMPACT</a><a href="#contact">CONTACT</a></nav>
+<nav id="nav" aria-label="メインメニュー"><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#solutions">SOLUTIONS</a><a href="#use-case">USE CASE</a><a href="#technology">TECHNOLOGY</a><a href="#connected-care">CONNECTED CARE</a><a href="#roadmap">IMPACT</a><a href="#contact">CONTACT</a></nav>
 <div class="lang-switch" role="group" aria-label="言語選択"><span class="lang-globe" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.7 5.3 3.7 8.5s-1.3 6.2-3.7 8.5c-2.4-2.3-3.7-5.3-3.7-8.5S9.6 5.8 12 3.5Z"/></svg></span><a class="lang" href="landing-en.html" hreflang="en" lang="en">EN</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang" href="index.html" hreflang="ko" lang="ko">KR</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang active" href="landing-ja.html" hreflang="ja" lang="ja" aria-current="page">JP</a></div>
 <button class="menu-toggle" type="button" aria-label="メニューを開く" data-open="メニューを開く" data-close="メニューを閉じる" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
 </div></header><main id="main">
@@ -387,7 +389,9 @@ nav a{font-size:.7rem;letter-spacing:.09em;white-space:nowrap}
 <strong>安否確認の電話</strong><span>仮のシナリオ</span></div></div><div class="day-body"><span class="day-time">03:22 PM</span><h3>ご家族とつながる安心</h3><p>動作記録を確認し、安否確認の電話をかけます。</p></div></li></ol><p class="day-note">仮の利用シナリオです。実際の検知・対応時間を保証するものではありません。</p></div></section><section id="technology" class="technology" aria-labelledby="tech-title"><div class="wrap">
 <div class="sec-head"><div><p class="eyebrow">TECHNOLOGY</p><h2 id="tech-title" class="sec-title">See the Movement,<br>Not the Private Life.</h2></div><p>プライベートな映像ではなく、動きを見守る技術。同じ瞬間を二つの方法で比較します。</p></div>
 <div class="compare">
-<figure class="cmp cmp--cam"><div class="cmp-media"><img src="assets/hero-en-poster.jpg" alt="一般的なホームカメラの映像で確認するイメージ" width="854" height="480" loading="lazy"><span class="cmp-rec">REC</span></div>
+<figure class="cmp cmp--cam"><div class="cmp-media"><img src="assets/hero-en-poster.jpg" alt="一般的なホームカメラの映像で確認するイメージ" width="854" height="480" loading="lazy">
+<svg class="cmp-hud" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path d="M26 62V26h34M340 26h34v36M374 238v36h-34M60 274H26v-36" fill="none" stroke="#eafcff" stroke-opacity=".5" stroke-width="2"/></svg>
+<span class="cmp-rec">REC</span><span class="cmp-time">16:42:07</span></div>
 <figcaption><strong>Conventional Camera View</strong><span>一般的な映像による確認</span></figcaption></figure>
 <figure class="cmp cmp--motion"><div class="cmp-media"><svg viewBox="0 0 400 300" role="img" aria-label="骨格と関節座標で表した動きの例" xmlns="http://www.w3.org/2000/svg">
 <rect x="118" y="26" width="164" height="252" fill="none" stroke="#7de7ef" stroke-opacity=".26" stroke-width="1.2" stroke-dasharray="5 7"/>
