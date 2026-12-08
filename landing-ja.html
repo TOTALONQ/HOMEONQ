@@ -348,10 +348,119 @@ nav a{font-size:.7rem;letter-spacing:.09em;white-space:nowrap}
 .value em{display:block}
 .eco-badge{font-style:normal}
 @media(max-width:650px){nav a{font-size:.76rem;letter-spacing:.09em}.hero-bottom{display:none}.inq-panel{grid-template-columns:1fr}.ino-actions{width:100%}.ino-actions .btn{flex:1 1 auto}}
+/* ===== 2026-12-09 · unified center alignment · brand groups · daily report ===== */
+/* 1) HERO — copy centered, intro video below */
+.hero .hero-layout{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:clamp(24px,3.2vw,42px);max-width:1080px;margin:0 auto}
+.hero .hero-copy{width:min(100%,980px)}
+.hero .hero-kicker{justify-content:center;margin-bottom:20px}
+.hero .hero-kicker:before{display:none}
+.hero .hero-copy h1{font-size:clamp(2.5rem,5.4vw,4.8rem);letter-spacing:-.06em}
+.hero .hero-description{margin:24px auto 0;max-width:52ch}
+.hero .hero-tech{margin-top:18px}
+.hero .hero-actions{order:2;justify-content:center;gap:12px;margin-top:0}
+.hero .hero-video{order:3;width:min(100%,1000px)}
+.hero-content{padding:calc(var(--header) + clamp(28px,5vh,60px)) 0 clamp(52px,7vh,86px)}
+@media(max-width:900px){
+  .hero{align-items:center}
+  .hero .hero-copy h1{font-size:clamp(2.3rem,9vw,3.4rem)}
+  .hero .hero-video{width:100%}
+  .hero .hero-actions{width:100%}
+}
+
+/* 2) one center line from ABOUT to CONTACT */
+.about-intro{text-align:center;max-width:960px;margin:0 auto clamp(38px,4.4vw,58px)}
+#technology .sec-head,#roadmap .sec-head{display:block;text-align:center;max-width:960px;margin:0 auto clamp(34px,4.4vw,58px)}
+#technology .sec-head>p,#roadmap .sec-head>p{max-width:640px;margin:18px auto 0}
+#technology .sec-head h2{margin-top:14px}
+.cmp figcaption{align-items:center;text-align:center}
+.diff{text-align:center}
+.diff svg{margin:0 auto}
+.flow-step{text-align:center}
+.day-note{justify-content:center}
+.metrics-head{flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px}
+.banner{text-align:center}
+.banner p{margin-left:auto;margin-right:auto}
+#contact .eyebrow,#contact .contact-heading,#contact .contact-sub{text-align:center}
+#contact .contact-sub{max-width:620px;margin-left:auto;margin-right:auto}
+.direct{justify-content:center;text-align:center;gap:14px 28px}
+.faq h3{text-align:center}
+
+/* 3) SOLUTIONS — B2C · HOMEONQ / B2B · B2G · TOTALONQ */
+.sol-groups{display:flex;flex-direction:column;gap:clamp(26px,3.6vw,44px)}
+.sol-group+.sol-group{padding-top:clamp(24px,3.2vw,38px);border-top:1px solid var(--hair2)}
+.sol-group-head{display:flex;flex-direction:column;align-items:center;gap:9px;margin-bottom:clamp(18px,2.4vw,28px);text-align:center}
+.sol-brand{display:inline-flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;padding:9px 20px;border:1px solid #c9dade;border-radius:999px;background:#fff;font-size:.82rem;font-weight:800;letter-spacing:.09em;color:#0f3d4b;box-shadow:0 16px 32px -28px rgba(16,32,43,.6)}
+.sol-brand em{font-style:normal;font-weight:700;letter-spacing:.02em;color:#2f7f93}
+.sol-group-note{margin:0;font-size:.86rem;color:var(--muted2)}
+.sol-grid--1{grid-template-columns:minmax(0,1fr)}
+.sol-grid--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sol-card--wide{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:stretch}
+.sol-card--wide .sol-visual{aspect-ratio:auto;min-height:320px;height:100%}
+.sol-visual{background:#0c2030}
+.sol-visual:after{display:none}
+.sol-visual img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s ease}
+.sol-card:hover .sol-visual img{transform:scale(1.03)}
+.sol-card--wide .sol-body{padding:clamp(24px,3vw,42px)}
+.sol-card--wide h3{font-size:clamp(1.35rem,2vw,1.85rem)}
+@media(max-width:900px){.sol-grid--2{grid-template-columns:1fr}.sol-card--wide{grid-template-columns:1fr}.sol-card--wide .sol-visual{aspect-ratio:16/9;min-height:0}}
+
+/* 4) USE CASE — daily safety report, rebuilt from the live app screen */
+.report-show{display:flex;flex-direction:column;align-items:center;text-align:center;gap:clamp(22px,3vw,32px);margin:0 auto clamp(40px,5vw,64px);max-width:1000px}
+.report-copy{max-width:680px}
+.report-copy h3{margin:14px 0 0;font-size:clamp(1.4rem,2.4vw,2rem);font-weight:600;letter-spacing:-.04em;line-height:1.32}
+.report-copy>p{margin:14px 0 0;color:var(--muted2);font-size:.94rem;line-height:1.8}
+.report-points{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;list-style:none;margin:16px 0 0;padding:0}
+.report-points li{font-size:.76rem;font-weight:700;color:#24697a;background:#e5f1f4;border:1px solid #cfe4e9;border-radius:999px;padding:6px 12px}
+.app-report{width:min(100%,430px);margin:0 auto;padding:12px 12px 0;border:1px solid #e2e9ee;border-radius:26px;background:#f4f7f9;box-shadow:0 44px 90px -58px rgba(10,32,45,.75);text-align:left;font-variant-numeric:tabular-nums}
+.ar-card{padding:18px 18px 16px;border:1px solid #e6edf0;border-radius:18px;background:#fff;box-shadow:0 10px 26px -24px #0b2530}
+.ar-card+.ar-card{margin-top:12px}
+.ar-card h4{margin:0;font-size:1.12rem;font-weight:800;letter-spacing:-.03em;color:#122132}
+.ar-sub{margin:7px 0 0;font-size:.76rem;line-height:1.5;color:#6d8492}
+.ar-gauge-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
+.ar-num{flex:none;min-width:108px}
+.ar-num strong{display:block;font-size:2.9rem;font-weight:800;line-height:.95;letter-spacing:-.055em;color:#0f2c45;font-variant-numeric:tabular-nums}
+.ar-num>span{display:block;margin-top:6px;font-size:.95rem;font-weight:700;color:#516a78}
+.ar-badge{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:7px 13px;border-radius:999px;background:#0e2740;color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.01em}
+.ar-badge svg{width:15px;height:15px}
+.ar-gauge{flex:1;width:auto;max-width:232px;height:auto}
+.ar-legend{display:flex;justify-content:space-between;gap:6px;margin:16px 0 0;padding:0;list-style:none;font-size:.72rem;font-weight:600;color:#48606e}
+.ar-legend li{display:inline-flex;align-items:center;gap:5px}
+.ar-legend i{display:inline-block;width:9px;height:9px;border-radius:2px}
+.ar-legend .lg-danger i{background:#bf3b2f}
+.ar-legend .lg-warn i{background:#e8a33c}
+.ar-legend .lg-safe i{background:#4e9b63}
+.ar-note{display:flex;gap:9px;margin:15px 0 0;padding-top:14px;border-top:1px solid #e9eef1;font-size:.78rem;line-height:1.55;color:#546b79}
+.ar-note svg{flex:none;width:16px;height:16px;margin-top:1px;color:#7c94a1}
+.ar-events ul{margin:8px 0 0;padding:0;list-style:none}
+.ar-events li{display:grid;grid-template-columns:44px minmax(0,1fr) auto 14px;align-items:center;gap:11px;padding:13px 0;border-top:1px solid #edf2f4}
+.ar-events li:first-child{border-top:0;padding-top:6px}
+.ar-ico{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#eef2fb;color:#2b3a55}
+.ar-ico svg{width:21px;height:21px}
+.ar-events b{font-size:.94rem;font-weight:600;color:#16233a}
+.ar-right{text-align:right}
+.ar-right em{display:block;font-style:normal;font-size:1rem;font-weight:800;letter-spacing:-.02em;color:#16233a;font-variant-numeric:tabular-nums}
+.ar-right i{display:inline-block;margin-top:5px;font-style:normal;font-size:.71rem;font-weight:700;letter-spacing:.01em;padding:3px 8px;border-radius:999px}
+.ar-right i.good{background:#e3f2e6;color:#2f7d4e}
+.ar-right i.warn{background:#fdeed6;color:#a5641b}
+.ar-chev{color:#b3c2cb}
+.ar-chev svg{width:14px;height:14px}
+.ar-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:14px -12px 0;padding:11px 8px 12px;border-top:1px solid #e6eef1;border-radius:0 0 26px 26px;background:#fff}
+.ar-tabs span{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:.64rem;font-weight:700;color:#8b9aa6}
+.ar-tabs span.on{color:#14233a}
+.ar-tabs svg{width:19px;height:19px}
+.ar-demo{margin:10px 0 0;text-align:center;font-size:.7rem;color:#8298a3}
+@media(max-width:560px){.app-report{border-radius:22px}.ar-num strong{font-size:2.4rem}.ar-num{min-width:92px}.ar-card{padding:16px 15px 14px}.ar-tabs{border-radius:0 0 22px 22px}}
+
+/* 5) KR nav — Korean with English in parentheses */
+.nav-en{font-size:.82em;font-weight:600;letter-spacing:.02em;color:#93aeb9}
+nav a:hover .nav-en{color:var(--cyan)}
+@media(max-width:1200px){nav{gap:clamp(7px,1vw,16px)}nav a{font-size:.66rem}.nav-en{display:none}}
+@media(max-width:650px){.nav-en{display:inline}}
+
 </style></head><body><a class="skip" href="#main">本文へ移動</a><header><div class="wrap header-inner">
 <a class="logo" href="#home"><span class="logo-dot" aria-hidden="true"></span>HOMEONQ</a>
 <nav id="nav" aria-label="メインメニュー"><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#solutions">SOLUTIONS</a><a href="#use-case">USE CASE</a><a href="#technology">TECHNOLOGY</a><a href="#connected-care">CONNECTED CARE</a><a href="#roadmap">IMPACT</a><a href="#contact">CONTACT</a></nav>
-<div class="lang-switch" role="group" aria-label="言語選択"><span class="lang-globe" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.7 5.3 3.7 8.5s-1.3 6.2-3.7 8.5c-2.4-2.3-3.7-5.3-3.7-8.5S9.6 5.8 12 3.5Z"/></svg></span><a class="lang" href="landing-en.html" hreflang="en" lang="en">EN</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang" href="index.html" hreflang="ko" lang="ko">KR</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang active" href="landing-ja.html" hreflang="ja" lang="ja" aria-current="page">JP</a></div>
+<div class="lang-switch" role="group" aria-label="言語選択"><span class="lang-globe" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.3 3.7 5.3 3.7 8.5s-1.3 6.2-3.7 8.5c-2.4-2.3-3.7-5.3-3.7-8.5S9.6 5.8 12 3.5Z"/></svg></span><a class="lang" href="index.html" hreflang="ko" lang="ko">KR</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang" href="landing-en.html" hreflang="en" lang="en">EN</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang active" href="landing-ja.html" hreflang="ja" lang="ja" aria-current="page">JP</a></div>
 <button class="menu-toggle" type="button" aria-label="メニューを開く" data-open="メニューを開く" data-close="メニューを閉じる" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
 </div></header><main id="main">
 <section id="home" class="hero" aria-labelledby="hero-title"><div class="hero-photo" aria-hidden="true"></div><div class="hero-shade" aria-hidden="true"></div>
@@ -368,19 +477,29 @@ nav a{font-size:.7rem;letter-spacing:.09em;white-space:nowrap}
 <div class="card-content"><p class="card-label">VISION</p><h3 id="vision-title">つながる見守り、<br>広がる可能性。</h3><p>2035年、アジア市場への進出と技術標準化を目指します。一つの家庭から始まった安心が地域社会の見守りへ広がるよう、検証された技術とパートナーシップを着実に積み重ねてまいります。</p></div></article></div>
 </div></section><section id="solutions" class="sec sec--paper" aria-labelledby="solutions-title"><div class="wrap">
 <div class="sec-head sec-head--center"><p class="eyebrow">SOLUTIONS</p><h2 id="solutions-title">One Technology.<br>Three Ways to Care.</h2><p>一つの技術でつながる、個人・事業者・地域社会。</p></div>
-<div class="sol-grid"><article class="sol-card"><div class="sol-visual" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5"/><path d="M16 6.2a3 3 0 0 1 0 5.6"/><path d="M17 14.4c2.2.5 3.6 2.2 3.6 4.6"/></svg></div>
+<div class="sol-groups"><section class="sol-group"><div class="sol-group-head"><span class="sol-brand">B2C · HOMEONQ</span><p class="sol-group-note">住み慣れた家で続ける自立した暮らし</p></div><div class="sol-grid sol-grid--1"><article class="sol-card sol-card--wide"><div class="sol-visual"><img src="assets/sol-homeonq.jpg" width="712" height="400" alt="自宅でお茶を楽しみながらくつろぐ高齢者" loading="lazy"></div>
 <div class="sol-body"><p class="sol-tag"><b>B2C</b><span>For Families</span></p>
 <h3>ご家族には安心を、<br>高齢者には自由を。</h3><ul class="sol-list"><li>離れて暮らすご家族の日々の活動確認</li><li>転倒の疑い・長時間の無動作の通知</li><li>骨格に基づく動作記録</li><li>本日の活動レポート</li><li>プライバシーに配慮した自立した暮らしの支援</li></ul>
-<a class="sol-cta" href="#contact" data-preselect="family">家庭用サービスのご案内<svg class="arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></article><article class="sol-card"><div class="sol-visual" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V5.5h8.5V20"/><path d="M13.5 9.5H19V20"/><path d="M8 8.5h2.5M8 12h2.5M8 15.5h2.5M16 12.5h.01M16 16h.01"/><path d="M3.5 20h17"/></svg></div>
+<a class="sol-cta" href="#contact" data-preselect="family">家庭用サービスのご案内<svg class="arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></article></div></section><section class="sol-group"><div class="sol-group-head"><span class="sol-brand">B2B · B2G · TOTALONQ</span><p class="sol-group-note">事業者・自治体をつなぐ見守りの基盤</p></div><div class="sol-grid sol-grid--2"><article class="sol-card"><div class="sol-visual"><img src="assets/sol-totalonq-b2b.jpg" alt="モニターで利用者の状況を確認するスタッフ" width="854" height="480" loading="lazy"></div>
 <div class="sol-body"><p class="sol-tag"><b>B2B</b><span>For Care Providers</span></p>
 <h3>見守りの効率を高め、<br>見守りの空白を減らす。</h3><ul class="sol-list"><li>ご利用者の日々の活動確認の支援</li><li>確認が必要な方の把握</li><li>データに基づく見守り業務の支援</li><li>訪問介護・福祉施設との連携</li><li>事業者単位でのサービス導入モデル</li></ul><p class="sol-note">事業提案・今後の開発計画</p>
-<a class="sol-cta" href="#contact" data-preselect="business">事業者導入のご相談<svg class="arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></article><article class="sol-card"><div class="sol-visual" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20h17"/><path d="M6.5 20v-7M10.2 20v-7M13.8 20v-7M17.5 20v-7"/><path d="m12 4 8 4.5H4L12 4Z"/></svg></div>
+<a class="sol-cta" href="#contact" data-preselect="business">事業者導入のご相談<svg class="arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></article><article class="sol-card"><div class="sol-visual"><img src="assets/sol-totalonq-b2g.jpg" width="712" height="400" alt="高齢者と笑顔で話すスタッフ" loading="lazy"></div>
 <div class="sol-body"><p class="sol-tag"><b>B2G</b><span>For Local Governments</span></p>
 <h3>一つの家庭の安心から、<br>地域社会の見守りへ。</h3><ul class="sol-list"><li>独居高齢者の安全確認支援</li><li>地域の包括的な見守り・支援体制との連携</li><li>見守りの空白地域への支援</li><li>高齢者向け住環境整備事業との連携</li><li>地域単位での実証事業・連携モデル</li></ul><p class="sol-note">今後の実証・連携モデル</p>
-<a class="sol-cta" href="#contact" data-preselect="government">自治体実証事業のご相談<svg class="arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></article></div></div></section><section id="use-case" class="sec sec--paper" aria-labelledby="usecase-title"><div class="wrap">
+<a class="sol-cta" href="#contact" data-preselect="government">自治体実証事業のご相談<svg class="arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div></article></div></section></div></div></section><section id="use-case" class="sec sec--paper" aria-labelledby="usecase-title"><div class="wrap">
 <div class="sec-head sec-head--center"><p class="eyebrow">USE CASE · A DAY WITH HOMEONQ</p><h2 id="usecase-title">いつもの一日に、<br>安心がつながります。</h2></div>
-<ol class="day"><li class="day-item"><div class="day-media"><img src="assets/hero-en-poster.jpg" alt="自宅でお茶を飲みながらくつろぐ高齢の女性" width="854" height="480" loading="lazy"></div><div class="day-body"><span class="day-time">08:00 AM</span><h3>いつもどおりに始まる一日</h3><p>AIが日常の動きを解析します。</p></div></li><li class="day-item"><div class="day-media"><div class="mini-phone"><div class="mp-head"><span>HOMEONQ</span><span class="mp-dot" aria-hidden="true"></span></div>
-<strong class="mp-title">本日の活動レポート</strong><div class="mp-bars" aria-hidden="true"><span style="--h:26%"></span><span style="--h:44%"></span><span style="--h:33%"></span><span style="--h:62%"></span><span style="--h:82%"></span><span style="--h:54%"></span><span style="--h:70%"></span><span style="--h:38%"></span><span style="--h:58%"></span></div><span class="mp-foot">今日の動き・表示例</span></div></div><div class="day-body"><span class="day-time">12:00 PM</span><h3>離れていても確認できる日常</h3><p>ご家族がアプリで本日の活動レポートを確認します。</p></div></li><li class="day-item"><div class="day-media"><div class="motion-panel"><b>MOTION DETECTED</b>
+<div class="report-show">
+<div class="report-copy"><p class="eyebrow">デイリーレポート</p><h3>一日の動きを、<br>一枚の安心レポートに。</h3><p>安心スコアと主なイベントを一画面で確認できます。レポート・通知・映像・設定の4つのタブで一日の様子をたどれます。</p><ul class="report-points"><li>安心スコアと危険・注意・安心の区分</li><li>主なイベント4つのまとめ</li><li>レポート・通知・映像・設定</li></ul></div>
+<div class="app-report">
+<div class="ar-card ar-score"><h4>今日の安心スコア</h4><p class="ar-sub">これまで7時間25分の記録をもとに・1日のうちに更新されます</p>
+<div class="ar-gauge-row"><div class="ar-num"><strong>82</strong><span>/ 100</span><em class="ar-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-4.8"/></svg>安心</em></div>
+<svg class="ar-gauge" viewBox="0 0 220 130" aria-hidden="true"><path d="M20 110A90 90 0 0 1 135.1 23.6" fill="none" stroke="#bf3b2f" stroke-width="22"/><path d="M135.1 23.6A90 90 0 0 1 181.1 54.8" fill="none" stroke="#ecd3a8" stroke-width="22"/><path d="M181.1 54.8A90 90 0 0 1 200 110" fill="none" stroke="#a9d3b4" stroke-width="22"/><line x1="110" y1="110" x2="169.1" y2="72.5" stroke="#102a43" stroke-width="8" stroke-linecap="round"/><circle cx="110" cy="110" r="8" fill="#102a43"/></svg></div>
+<ul class="ar-legend"><li class="lg-danger"><i></i>危険 0〜59</li><li class="lg-warn"><i></i>注意 60〜79</li><li class="lg-safe"><i></i>安心 80〜100</li></ul>
+<p class="ar-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5"/><path d="M12 7.8v.01"/></svg><span>いつもと変わらない一日でした。転倒を疑う動きはありませんでした。</span></p></div>
+<div class="ar-card ar-events"><h4>主なイベントのまとめ</h4><ul><li><span class="ar-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5.5" r="2.2"/><path d="M12 8v5"/><path d="m12 13-3.2 3.2M12 13l3.2 3.2"/><path d="M7.6 10.6h8.8"/></svg></span><b>歩行</b><span class="ar-right"><em>3,215歩</em><i class="good">↑ 8% 増加</i></span><span class="ar-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></li><li><span class="ar-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5Z"/></svg></span><b>夜間の活動</b><span class="ar-right"><em>4分</em><i class="good">↓ 2分 減少</i></span><span class="ar-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></li><li><span class="ar-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3v3.5l4 3 4-3V3M8 21v-3.5l4-3 4 3V21"/></svg></span><b>最も長い無活動</b><span class="ar-right"><em>46分</em><i class="warn">↑ 6分 増加</i></span><span class="ar-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></li><li><span class="ar-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19v-8M3 15h18v4M6.5 11.6a1.8 1.8 0 1 0 0-.01M10 14v-2h7a3 3 0 0 1 3 3"/></svg></span><b>ベッドにいた時間</b><span class="ar-right"><em>7時間20分</em><i class="good">変化なし</i></span><span class="ar-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span></li></ul></div>
+<div class="ar-tabs"><span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9.5 4V2.8h5V4M9 9.5h6M9 13h6M9 16.5h4"/></svg>レポート</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 16V11a6 6 0 1 0-12 0v5l-2 2h16l-2-2Z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>通知</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="12" height="11" rx="2.5"/><path d="m15 10.5 6-3v9l-6-3"/></svg>映像</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 4v3M14 4v3M10 17v3M14 17v3M4 10h3M4 14h3M17 10h3M17 14h3"/></svg>設定</span></div><p class="ar-demo">表示例・仮のデータ</p>
+</div></div>
+<ol class="day"><li class="day-item"><div class="day-media"><img src="assets/hero-en-poster.jpg" alt="自宅でお茶を飲みながらくつろぐ高齢の女性" width="854" height="480" loading="lazy"></div><div class="day-body"><span class="day-time">08:00 AM</span><h3>いつもどおりに始まる一日</h3><p>AIが日常の動きを解析します。</p></div></li><li class="day-item"><div class="day-media"><img src="assets/usecase-report-checkin.jpg" alt="スマートフォンでデイリーレポートを確認するご家族" width="854" height="480" loading="lazy"></div><div class="day-body"><span class="day-time">12:00 PM</span><h3>離れていても確認できる日常</h3><p>ご家族がアプリで本日の活動レポートを確認します。</p></div></li><li class="day-item"><div class="day-media"><div class="motion-panel"><b>MOTION DETECTED</b>
 <svg viewBox="0 0 300 200" role="img" aria-label="MOTION DETECTED" xmlns="http://www.w3.org/2000/svg">
 <rect x="26" y="30" width="248" height="136" rx="6" fill="none" stroke="#7de7ef" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="4 6"/>
 <circle cx="78" cy="92" r="13" fill="none" stroke="#83edf5" stroke-width="2"/><circle cx="78" cy="92" r="2.4" fill="#d7ffff"/>
